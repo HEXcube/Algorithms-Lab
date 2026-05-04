@@ -9,4 +9,4 @@ On Ubuntu 16.04 LTS or up:
 
     jupyter lab
 
-Or [run online on Google Colab](https://colab.research.google.com/github/HEXcube/Algorithms-Lab)
+Or [run online on Google Colab](https://colab.research.google.com/github/RohanVilloth/Algorithms-Lab)
